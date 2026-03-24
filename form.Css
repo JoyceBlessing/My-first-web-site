@@ -1,0 +1,71 @@
+/* styling the main section */
+#sec{
+    width: 100%;
+    min-height: 85vh;
+    background-image:url("./image/blue.jpg");
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.child{
+    width:40%;
+    min-height: 60vh;
+    background-color: rgba(0, 0, 0, 0.395);
+    border-radius: 9px;
+    padding: 2rem;
+    display:flex ;
+    flex-direction: column;
+    animation: animie 0.7s ease forwards;
+
+    div{
+        display: flex;
+        align-items: center;
+        padding: 0.5rem 0rem;
+        label{
+            font-size: 25px;
+        }
+        input{
+            flex: 2 1 8rem; 
+            padding: 0.7rem 0rem;
+            background-color: rgba(255, 228, 196, 0.372);
+            border: none;
+            border-radius: 3px;
+        }
+        textarea{
+            width: 100%;
+            resize: none;
+            padding: 0.5rem rem;
+            background-color: rgba(255, 228, 196, 0.345);
+            border: none;
+            border-radius: 3px;
+        }    
+    }
+    h2{
+        font-size: 45px;
+        text-align: center;
+    } 
+}     
+@keyframes animie{
+        from{
+            opacity: 0;
+            transform:translate(0%, -50%);
+        }
+        to{
+            opacity: 1;
+            transform: translate(0,0);
+        }
+            
+}    
+.child div,h2c{
+    flex: 1 1 2rem;
+}
+#gh{
+    background-color: rgba(0, 179, 255, 0.669);
+    border: none;
+    border-radius: 3px;
+    color: white;
+
+}

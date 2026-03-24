@@ -1,0 +1,65 @@
+/* removing padding, margin and global styling */
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+#head nav{
+    background-color: white;
+    position: sticky;
+    top: 0;
+
+}
+a{
+    text-decoration: none;
+    color: grey;
+}
+#nav{
+    width: 100%;
+    min-height: 9vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    margin: auto;
+}
+.list{
+    display: flex;
+    list-style: none;
+    flex: 1 1 24rem;
+    justify-content: space-around;
+    
+}
+.logo{
+    font-size: 600;
+    color: #4e4e4e;
+}
+/* main */
+#parent{
+    width: 100%;
+    min-height: 60vh;
+    background-color: grey;
+    padding: 2rem 0rem;
+    justify-content:center;
+    align-items: center;
+
+}
+.topic h1{
+    font-size: 1300;
+    font-family:sans-serif;
+    span{
+        color: aqua;
+    }
+}
+.child{
+    display: flex;
+    gap: 5rem;
+    p{
+        padding: 2rem 0rem;
+        flex-wrap: wrap;
+        width: 400px;
+        
+    }
+}
+
+

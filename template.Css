@@ -1,0 +1,61 @@
+/* removing margin padding and global styling */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+   font-family:Arial, sans-serif ;
+    line-height:1.6;
+    background-color: bisque;
+    color: #333;
+
+    
+    
+}
+header{
+    background-color: #333333bd;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+nav ul{
+    list-style: none;
+    background-color:rgba(0, 128, 70, 0.717);
+    text-align: center;
+    padding: 0.5rem 0;
+}
+nav ul li{
+    display: inline;
+    margin: 0 10px;
+}
+nav ul li a{
+    color: #fff;
+    text-decoration: none;
+}
+main{
+    display: flex;
+    padding: 20px;
+}
+section#about{
+    flex: 3rem;
+    background: rgba(255, 166, 0, 0.562);
+    padding: 15px;
+    margin-right: 10px;
+}
+aside{
+    flex: 1rem;
+    background:rgba(0, 81, 255, 0.694);
+    padding: 15px;
+    margin-left: 10px;
+}
+footer{
+    background-color: #333333b6;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+
+}
